@@ -30,6 +30,24 @@ This appears to be a new hackathon project with minimal initial setup:
 - No existing codebase, dependencies, or build configuration
 - Ready for initial development setup
 
+## Development Workflow
+
+**MANDATORY**: All development agents MUST follow this consistent workflow:
+
+1. **Branch Management**: Always create a new feature branch before making changes
+   - Use descriptive branch names (e.g., `feature/mobile-ordering`, `fix/auth-bug`)
+   - Never commit directly to main/master branch
+
+2. **Commit Strategy**: Make small, focused commits with clear messages
+   - Commit early and often with meaningful changes
+   - Use conventional commit format: `type: description`
+   - Examples: `feat: add mobile order component`, `fix: resolve auth timeout`
+
+3. **Pull Request Process**: When feature is complete, open a proper PR
+   - Include clear description of changes and testing performed
+   - Reference any related issues or requirements
+   - Wait for review before merging
+
 ## Development Notes
 
 Since this is a fresh hackathon project, any technology stack and architecture decisions will need to be made based on the challenge requirements. Consider:
@@ -37,3 +55,23 @@ Since this is a fresh hackathon project, any technology stack and architecture d
 - Integration with existing POS systems for seamless operations
 - Real-time order tracking to reduce perceived wait times
 - Loyalty program integration for the 45% frustrated with current program
+
+## Agent-Specific Instructions
+
+### Angular Coffee App Developer Agent
+- MUST follow the Development Workflow above for all code changes
+- Focus on mobile-first responsive design for coffee shop ordering
+- Implement fast, intuitive user interfaces optimized for quick transactions
+- Consider offline capabilities and real-time order status updates
+
+### UX Product Owner Agent
+- MUST follow the Development Workflow above when creating any code artifacts
+- Focus on Sarah Chen persona and <3 minute wait time goal
+- Prioritize user flows that reduce friction in ordering process
+- Document user stories and acceptance criteria in PR descriptions
+
+### Mobile QA Specialist Agent
+- MUST follow the Development Workflow above for test implementations
+- Focus on performance testing for peak hour traffic simulation
+- Test mobile ordering flows under various network conditions
+- Validate loyalty program integration and payment processing
